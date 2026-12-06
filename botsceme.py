@@ -2437,7 +2437,7 @@ async def main():
         )
         print(f"Бот @{info.get('username')} запущен. Напиши ему /start")
         # Кнопка Telegram Mini App (задаётся через MINI_APP_URL после публикации HTTPS-сайта)
-        mini_app_url = os.getenv("MINI_APP_URL", "").strip()
+        MINI_APP_URL = os.getenv("MINI_APP_URL", "https://mechagram-bot.onrender.com/") ("MINI_APP_URL", "").strip()
         if mini_app_url:
             res = await api_call(bot, "setChatMenuButton", {
                 "menu_button": {"type": "web_app", "text": "Открыть приложение",
